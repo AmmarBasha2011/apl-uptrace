@@ -1,20 +1,20 @@
 {
-  "name": "uptrace",
-  "package": "uptrace",
-  "version": "1.0.0",
-  "title": "مكتبة uptrace — مكتبة uptrace للغة APL للغة APL",
-  "description": "مكتبة uptrace للغة APL. كلمات عربية للغة APL تلف حزمة uptrace.",
-  "entry": "uptrace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uptrace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uptrace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uptrace"
+ "name": "uptrace",
+ "package": "uptrace",
+ "version": "1.0.0",
+ "title": "مكتبة uptrace للغة APL",
+ "description": "مكتبة uptrace للغة APL. كلمات عربية للغة APL تلف حزمة uptrace.",
+ "entry": "uptrace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uptrace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uptrace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uptrace"
 }
